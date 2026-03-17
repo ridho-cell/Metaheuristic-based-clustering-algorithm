@@ -1,0 +1,16 @@
+Description,Information
+Route_Type,Nominal
+Engine_Type,Nominal
+Maintenance_Status,Ordinal
+Speed_Over_Ground_knots,Numeric
+Engine_Power_kW,Numeric
+Distance_Traveled_nm,Numeric
+Draft_meters,Numeric
+Cargo_Weight_tons,Numeric
+Operational_Cost_USD,Numeric
+Revenue_per_Voyage_USD,Numeric
+Turnaround_Time_hours,Numeric
+Efficiency_nm_per_kWh,Numeric
+Seasonal_Impact_Score,Numeric
+Average_Load_Percentage,Numeric
+Name_Data,The Ship Performance Dataset

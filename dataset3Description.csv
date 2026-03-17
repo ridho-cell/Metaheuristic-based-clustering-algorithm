@@ -1,0 +1,9 @@
+Description,Information
+Gender,Nominal
+Age,Numeric
+Annual Income ($),Numeric
+Spending Score (1-100),Numeric
+Profession,Nominal
+Work Experience,Numeric
+Family Size,Numeric
+Name_Data,Shop Customer Data

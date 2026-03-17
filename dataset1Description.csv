@@ -1,0 +1,11 @@
+Description,Information
+Age,Numeric
+Gender,Nominal
+AnnualIncome,Numeric
+NumberOfPurchases,Numeric
+ProductCategory,Nominal
+TimeSpentOnWebsite,Numeric
+LoyaltyProgram,Nominal
+DiscountsAvailed,Ordinal
+PurchaseStatus,Nominal
+Name_Data,Predict Customer Purchase Behavior Dataset

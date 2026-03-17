@@ -1,0 +1,17 @@
+Description,Information
+Address,Nominal
+Gender,Nominal
+Age,Ordinal
+Occupation,Ordinal
+Income,Ordinal
+Motivation,Ordinal
+Frequency,Ordinal
+Model,Nominal
+Size,Numeric
+Color,Nominal
+Price,Numeric
+Place of purchase,Nominal
+Social Media Engagement,Ordinal
+Negotiation,Nominal
+Information Sources,Nominal
+Marketing Consent,Nominal
